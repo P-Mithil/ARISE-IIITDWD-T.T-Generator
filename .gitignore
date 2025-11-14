@@ -23,13 +23,15 @@ wheels/
 .installed.cfg
 *.egg
 
-# Output files
+# Output files (but keep source code)
 *.xlsx
 *.xls
 *.csv
 output/
 DATA/OUTPUT/
-iiitdwd_timetable_v2/
+# Exclude output subdirectories but keep source code
+iiitdwd_timetable_v2/DATA/
+iiitdwd_timetable_v2/__pycache__/
 
 # IDE
 .vscode/
